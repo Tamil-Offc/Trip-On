@@ -1,33 +1,6 @@
 // Mock destinations
 export const mockDestinations = [
   {
-    id: 1,
-    name: "Bali",
-    country: "Indonesia",
-    image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4",
-    description: "Tropical paradise with stunning beaches and vibrant culture",
-    featured: true,
-    rating: 4.8
-  },
-  {
-    id: 2,
-    name: "Paris",
-    country: "France",
-    image: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
-    description: "City of love with iconic landmarks and exquisite cuisine",
-    featured: true,
-    rating: 4.7
-  },
-  {
-    id: 3,
-    name: "Santorini",
-    country: "Greece",
-    image: "https://images.unsplash.com/photo-1533105079780-92b9be482077",
-    description: "Breathtaking island with white-washed buildings and blue domes",
-    featured: true,
-    rating: 4.9
-  },
-  {
     id: 4,
     name: "Tokyo",
     country: "Japan",
